@@ -12,6 +12,10 @@ Control your computer with hand gestures through a webcam — no keyboard, mouse
 - **C-sign gesture to exit** — distinctive enough that it never fires by accident.
 - **Live visual feedback** — keys highlight blue on hover and flash green on tap.
 
+## Architecture
+
+<img src="assets/architecture.svg" alt="GestureControl pipeline: webcam to MediaPipe hand tracker to gesture recognizer to interactor, which drives a virtual keyboard or mouse through PyAutoGUI" width="100%"/>
+
 ## How It Works
 
 ```
